@@ -384,6 +384,9 @@ block overlap은 성능 향상에 매우 중요하다.
 
 논문은 overlap이 miss rate를 유의미하게 줄인다고 보였다.
 
+아래 그림은 논문의 수치를 그대로 복제한 정량 그래프가 아니라,  
+`paper best point`와 `common default configuration`의 차이를 이해하기 위한 **개념 요약 그림**이다.
+
 ![Cell size and block size](https://github.com/user-attachments/assets/9f953900-0fb4-4133-9bf4-dd7155f83c0d)
 
 ---
@@ -447,6 +450,9 @@ HOG는 강력하지만 완전하지 않다.
 논문 결과에서 HOG는 비교 대상들보다 더 낮은 miss rate와 더 낮은 false positive를 동시에 달성했다.  
 특히 동일 miss rate 기준에서 false positive가 **한 자릿수 이상 낮아지는 구간**이 있었다.
 
+아래 그림은 논문 DET curve를 수치 그대로 재현한 것이 아니라,  
+**HOG가 lower-left 쪽에서 더 유리한 trade-off를 보인다는 점을 설명하기 위한 개념 비교 그림**이다.
+
 ![Conceptual DET Curve Comparison](https://github.com/user-attachments/assets/9d9d5d68-a605-4edc-8b9f-428e2267a756)
 
 ---
@@ -502,4 +508,3 @@ HOG는 강력하지만 완전하지 않다.
 ## 16. 참고
 
 - Navneet Dalal, Bill Triggs, **Histograms of Oriented Gradients for Human Detection**, CVPR 2005
-- 본 문서는 `Dalal and Triggs (2005)` 논문과 개인 정리 문서를 바탕으로 재구성함

@@ -1,0 +1,1 @@
+![HOG 전체 파이프라인](https://raw.githubusercontent.com/jakebeep00/Histograms-of-Oriented-Gradients-for-Human-Detection_Theroy/main/Hog_Image/1776400174.png)
